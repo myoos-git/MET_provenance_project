@@ -75,11 +75,11 @@ print("your code here")
 
 This site includes [JupyterLite](https://jupyterlite.readthedocs.io/), a version of Jupyter that runs entirely in the web browser. Visitors can open, edit, and run your notebook without installing Python, Anaconda, or Jupyter. The Python code runs on *their* computer, inside the browser, using [Pyodide](https://pyodide.org/) (Python compiled to WebAssembly).
 
-**[Open the example notebook →](notebook/notebooks/index.html?path=week10.ipynb)**
+**[Open the example notebook →](notebook/notebooks/index.html?path=met_provenance_data.ipynb)**
 
 Or try it right here, as an iFrame embedded in this page:
 
-<iframe src="notebook/notebooks/index.html?path=week10.ipynb" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
+<iframe src="notebook/notebooks/index.html?path=met_provenance_data.ipynb" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
 
 *(The embedded notebook only appears on the published site, not when viewing this file on GitHub.com.)*
 
