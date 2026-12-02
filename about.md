@@ -8,22 +8,18 @@
 ![Dogon Seated Couple](seated_couple.jpg)
 *A highlighted object within the collection which notably has a creation date ranging from 18th- early 19th century*
 
+
 ![Dogon Seated Couple Provenance Record Example](Seated_couple_provenance_record.png)
 *Note this record has no date for the first provenance record with makes the record 'incomplete'*
+
+The Metropolitian Museum of Art is considered an encylopedic museum to 
+
+### Actors within the Collection
+
 
 ![Table of Most Occurances in Provenance Names](Provenance_Names.png)
 *Rockefeller and the Primitive Art Museum are featured most often because the collection was donated due to the [closing of the Primitive Art Museum](https://resource.rockarch.org/story/nelson-rockefeller-museum-of-primitive-art-redefining-indigenous-art/)*
 
-### Actors within the Collection
-
-Regular expressions allowed the instances of provenance to be 
-
-```markdown
-|       | objectID  | isHighlight |
-| ----- | --------: | ----------: |
-| count | 492.00    | 492.00      |
-| mean  | 338124.42 | 0.08        |
-```
 
 Here's a full example: 
 
