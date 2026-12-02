@@ -8,7 +8,7 @@
 ![Dogon Seated Couple](seated_couple.jpg)
 *A highlighted object within the collection which notably has a creation date ranging from 18th- early 19th century and a first provenance date of 1977*
 
-![Dogon Seated Couple Provenance Record Example](seated_couple_provenance_record.png)
+![Dogon Seated Couple Provenance Record Example](Seated_couple_provenance_record.png)
 *Note this record has no date for the first provenance record*
 
 
