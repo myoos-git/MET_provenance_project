@@ -2,7 +2,7 @@
 # Jekyll builds the site from this repo (run by .github/workflows/pages.yml).
 # README.md becomes the home page, and links to other .md files are
 # rewritten to their .html versions when the site is built.
-title: Python Project
+title: MET Provenance gaps and actors in African Art Project 
 description: An INFO-664 Project
 
 # The notebook/ folder is built separately by JupyterLite (see

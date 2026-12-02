@@ -8,7 +8,7 @@
 ![Dogon Seated Couple](seated_couple.jpg)
 *A highlighted object within the collection which notably has a creation date ranging from 18th- early 19th century and a first provenance date of 1977*
 
-![Bar chart of average US Senate polling by state, split into Democrat, other/undecided, and Republican voter intention](average-senate-polling-late-october-nov.png)
+
 
 
 
