@@ -6,21 +6,13 @@
 
 
 ![Dogon Seated Couple](seated_couple.jpg)
-*A highlighted object within the collection which notably has a creation date ranging from 18th- early 19th century and a first provenance date of 1977*
+*A highlighted object within the collection which notably has a creation date ranging from 18th- early 19th century*
 
 ![Dogon Seated Couple Provenance Record Example](Seated_couple_provenance_record.png)
-*Note this record has no date for the first provenance record*
+*Note this record has no date for the first provenance record with makes the record 'incomplete'*
 
-
-Markdown images always fill the width of the page. To choose a size, use an HTML `<img>` tag instead. This works on GitHub.com and on the published site:
-
-```html
-<img src="women-artworks.png" alt="Bar chart of artists with the most works with 'women' in the title" width="500">
-```
-
-<img src="women-artworks.png" alt="Bar chart of artists with the most works with 'women' in the title. Edgar Degas has the most, with 14." width="500">
-
-*Artists with the most works with "women" in the title.*
+![Table of Most Occurances in Provenance Names](Provenance_Names.png)
+*Rockefeller and the Primitive Art Museum are featured most often because the collection was donated due to the [closing of the Primitive Art Museum](https://resource.rockarch.org/story/nelson-rockefeller-museum-of-primitive-art-redefining-indigenous-art/)*
 
 ### Actors within the Collection
 
