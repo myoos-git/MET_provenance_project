@@ -1,6 +1,5 @@
 # Objects Investigated
 
-[← Back to home](README.md)
 
 ### Seated Couple- Dogon artist
 

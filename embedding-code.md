@@ -1,6 +1,5 @@
 # Notebook
 
-[← Back to home](README.md)
 
 
 **[Open the example notebook →](notebook/notebooks/index.html?path=met_provenance_data.ipynb)**
