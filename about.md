@@ -11,11 +11,12 @@
 ![Dogon Seated Couple Provenance Record Example](Seated_couple_provenance_record.png)
 *Note this record has no date for the first provenance record with makes the record 'incomplete'*
 
-The Metropolitian Museum of Art is considered an encylopedic museum, however, the provenance within the African art collections is notably lacking with large gaps between the creation date and the first date listed in the provenance. 
+When beggining my project I had noticed inconsistencies between provenance records. Large date ranges, uncertainty, or no date within an individual provenance record such as above. Additionally gaps between the creation date and the first record of provenance ranged wildy as shown below. 
 
 ### Provenance Gaps
 
 ![Provenance Gaps Min and Max](Provenance_gaps.png)
+
 
 The following object id's have complete provenance [312427](https://www.metmuseum.org/art/collection/search/312427) , [312428](https://www.metmuseum.org/art/collection/search/312428) , [312380](https://www.metmuseum.org/art/collection/search/312380). The first two objects with complete provenance data are a set and will follow the same provenance path. 
 
