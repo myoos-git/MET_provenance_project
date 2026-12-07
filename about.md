@@ -19,8 +19,9 @@ The Metropolitian Museum of Art is considered an encylopedic museum, however, th
 
 The following object id's have complete provenance [312427](https://www.metmuseum.org/art/collection/search/312427) , [312428](https://www.metmuseum.org/art/collection/search/312428) , [312380](https://www.metmuseum.org/art/collection/search/312380). The first two objects with complete provenance data are a set and will follow the same provenance path. 
 
-![Complete Provenance Record](Provenance_Names.png) 
+![Complete Provenance Record](Complete_provenance_data.png) 
 
+![Lion provenance record](Lion_provenance_record) 
 
 ![Lion](Lion.jpg) 
 *complete provenance record object*
