@@ -1,6 +1,7 @@
 ## Actors in Provenance 
 
 ![Table of Most Occurances in Provenance Names](Provenance_Names.png)
-*Rockefeller and the Primitive Art Museum are featured most often because the collection was donated due to the [closing of the Primitive Art Museum](https://resource.rockarch.org/story/nelson-rockefeller-museum-of-primitive-art-redefining-indigenous-art/)*
 
-After utilizing a function called explode which allowed me to look through each individual record of provenance and run a count of the most often occurances of the names the 
+After utilizing a function called explode which allowed me to look through each individual record of provenance and run a count of the most often occurances of the names the chart above was created. The unsurprising first two results are due to the donation of [the Primitive Art Museum's collection](https://resource.rockarch.org/story/nelson-rockefeller-museum-of-primitive-art-redefining-indigenous-art/) to the MET in May of 1969. Nelson A. Rockefeller also bequest personal art objects to the museum as well upon his death.
+
+I wanted to further explore these individuals and galleries and immediately found infamous characters within art history. John J. Klejman is described as a [favorite "dealer-smuggler"](https://www.artnet.com/magazineus/features/hoving/artful-tom-chapter-twenty-four6-1-09.asp) by Thomas Hoving a former director of the MET. Which is now reflected in Klejman's wikidata item as his ["occupation"](https://www.wikidata.org/wiki/Q94876051) includes smuggler. This [archived Atlantic article](https://www.theatlantic.com/magazine/archive/1987/11/new-york-fake-masks/669978/) describes Henri Kamer as "perhaps the most infamous dealer of all".  
