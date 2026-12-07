@@ -24,7 +24,7 @@ The following object id's have complete provenance [312427](https://www.metmuseu
 ![Lion provenance record](Lion_provenance_record) 
 
 ![Lion](Lion.jpg) 
-*complete provenance record object*
+*complete provenance record object with surprisingly small gap in provenance*
 
 
 Next: [Code Examples →](embedding-code.md)
