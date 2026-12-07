@@ -13,12 +13,10 @@
 
 The Metropolitian Museum of Art is considered an encylopedic museum to 
 
-### Actors within the Collection
+### 
 
 
-![Table of Most Occurances in Provenance Names](Provenance_Names.png)
-*Rockefeller and the Primitive Art Museum are featured most often because the collection was donated due to the [closing of the Primitive Art Museum](https://resource.rockarch.org/story/nelson-rockefeller-museum-of-primitive-art-redefining-indigenous-art/)*
-
+Object id in API data and object number are different [312427](https://www.metmuseum.org/art/collection/search/312427) , [312428](https://www.metmuseum.org/art/collection/search/312428) , [312380](https://www.metmuseum.org/art/collection/search/312380). The first two objects with complete provenance data are a set and will follow the same provenance path. 
 
 Here's a full example: 
 
