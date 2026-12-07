@@ -11,7 +11,7 @@
 ![Dogon Seated Couple Provenance Record Example](Seated_couple_provenance_record.png)
 *Note this record has no date for the first provenance record with makes the record 'incomplete'*
 
-The Metropolitian Museum of Art is considered an encylopedic museum, however, the provenance within the African art collections is notably lacking with large gaps between the origin dat
+The Metropolitian Museum of Art is considered an encylopedic museum, however, the provenance within the African art collections is notably lacking with large gaps between the creation date and the first date listed in the provenance. 
 
 ### 
 
