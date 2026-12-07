@@ -28,4 +28,4 @@ The following object id's have complete provenance [312427](https://www.metmuseu
 *complete provenance record object with surprisingly small gap in provenance*
 
 
-Next: [Code Examples →](embedding-code.md)
+Next: [Notebook →](embedding-code.md)
