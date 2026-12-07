@@ -9,9 +9,13 @@ I wanted to further explore these individuals and galleries and immediately foun
 The Stillman's collection is reflected in [this essay excerpt](https://cms.staging.dma.org/art/collection/extended_information/45157) which establishes that many items were purchased in 1930s Brussels, Belgium in which the Congo was a colonial territory at the time. Also that collecting became not only a love but an obsession. While an excerpt [Fantastic Artifacts](https://www.guggenheim-venice.it/en/art/in-depth/exhibitions/fantastic-artifacts/.) highlights how inexpensive African masks and sculpture are on 5 occasions and specifically names from Carlebach gallery as the source. In the archived New Yorker artcile titled [Exotic](https://www.newyorker.com/magazine/1965/06/19/exotic.) it is suggested that African objects are easily aquired to the transition to Islam removing the significance of prior traditions. However these notions that cultural heritage were simply up for sale deglected the financial realities of colonial occupation.
 
 I utilized the MET's public facing collection search, which notably does have provenance as a category to search. To expand these names within the entirety of the MET's African art collection outside of my limited dataset. The results revealed as follows:
+
 John J. Klejman is associated with 114 objects. 
+
 Henri Kamer is associated with 103 objects. 
+
 Clark Stillman is associated with 69 objects. 
+
 Julius Carlebach gallery is associated with 102 objects. 
 
-My dataset only reflected a small portion of the total 2,987 objects within the African art collection at the MET. Further research by interns or more provenance researchers could 
+My dataset only reflected a small portion of the total 2,987 objects within the African art collection at the MET. Further research by interns or more provenance researchers could explore these gaps and actors. 
