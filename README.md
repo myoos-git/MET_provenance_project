@@ -5,9 +5,12 @@
 
 In 2021, the New York Times reported on the Metropolitian Museum of Art's repatriation of two [Benin Bronzes](https://www.nytimes.com/2021/06/09/arts/design/met-museum-benin-bronzes-nigeria.html) and the institutions hesitance to return similar objects. The MET has 74 instances of '[taken](https://www.metmuseum.org/art/collection/search?searchField=provenance&department=The+Michael+C.+Rockefeller+Wing&geolocation=Africa&q=taken)' in provenance records of African Art in the Michael C. Rockefeller wing. The first 5 results are all currently on display. Many of these taken objects are associated with [British occupation of Benin](https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes) during the scramble for Africa in the late 19th century. The long term affects of colonization linger in collections in which objects remain until requested by the country of origin. 
 
+![Benin Removed Label](Benin_Removed.jpg)
+*Note label states removed not taken within the exhibit*
+
 ![Benin Court Art](Benin_Court_Art.jpg) 
 
-*highlight taken vs removed in online records vs exhibition*
+*Photo taken December 4th, 2026 exhibition*
 
 The Michael C. Rockefeller wing features a large donated collection of Arts of Africa, Oceania, and the Americas. These categories are associated in the traditional art history education but are also notably one of two categories in which the wing represents the culture rather than the cultures themselves within the API. The MET's API also notably lacks [provenance](https://www.objectsofaffectioncollection.com/studies/the-museum-with-the-best-provenance-in-the-world-and-the-sentence-it-cannot-file) as a category to query. However, provenance is available to search on the collections website. 
 
