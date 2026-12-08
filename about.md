@@ -23,6 +23,9 @@ When begining my project I had noticed inconsistencies between provenance record
 [316594 record link](https://www.metmuseum.org/art/collection/search/316594)
 
 
+[312289 record](https://www.metmuseum.org/art/collection/search/312289)
+
+
 The following object id's have complete provenance [312427](https://www.metmuseum.org/art/collection/search/312427) , [312428](https://www.metmuseum.org/art/collection/search/312428) , [312380](https://www.metmuseum.org/art/collection/search/312380). The first two objects with complete provenance data are a set and will follow the same provenance path. Further webscraping could reveal a true number of complete provenance but it would require significantly more time. This is only a single section of a department and this project reveals the true scale of the project for the provenance research team. 
 
 
