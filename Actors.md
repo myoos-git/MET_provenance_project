@@ -6,7 +6,7 @@ After utilizing a function called explode which allowed me to look through each 
 
 
 ![John J. Klejman Wiki data occupation](Smuggler_Wiki.png)
-
+*John J. Klejman wikidata occupation*
 
 I wanted to further explore these individuals and galleries and immediately found infamous characters within art history. John J. Klejman is described as a [favorite "dealer-smuggler"](https://www.artnet.com/magazineus/features/hoving/artful-tom-chapter-twenty-four6-1-09.asp) by Thomas Hoving a former director of the MET. Which is now reflected in Klejman's wikidata item as his ["occupation"](https://www.wikidata.org/wiki/Q94876051) includes smuggler. An [archived Atlantic article](https://www.theatlantic.com/magazine/archive/1987/11/new-york-fake-masks/669978/) describes Henri Kamer as "perhaps the most infamous dealer of all". 
 
