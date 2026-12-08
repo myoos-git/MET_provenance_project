@@ -17,8 +17,11 @@ When begining my project I had noticed inconsistencies between provenance record
 
 ![Provenance Gaps Min and Max](Provenance_gaps.png)
 
+
 ![Max Provenance Gap](316594_Provenance.png)
-*Provenance rec
+*Provenance record for largest minimum gap*
+[316594 record link](https://www.metmuseum.org/art/collection/search/316594)
+
 
 The following object id's have complete provenance [312427](https://www.metmuseum.org/art/collection/search/312427) , [312428](https://www.metmuseum.org/art/collection/search/312428) , [312380](https://www.metmuseum.org/art/collection/search/312380). The first two objects with complete provenance data are a set and will follow the same provenance path. Further webscraping could reveal a true number of complete provenance but it would require significantly more time. This is only a single section of a department and this project reveals the true scale of the project for the provenance research team. 
 
