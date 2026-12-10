@@ -25,3 +25,5 @@ Julius Carlebach gallery is associated with 102 objects.
 
 
 My dataset only reflected a small portion of the total 2,987 objects within the African art collection at the MET. Further research by interns or more provenance researchers could explore these gaps and actors. 
+
+Next: [Notebook→](embedded-code.md)
