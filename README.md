@@ -10,7 +10,7 @@ In 2021, the New York Times reported on the Metropolitian Museum of Art's repatr
 
 
 ![Benin Court Art](Benin_Court_Art.jpg) 
-*Photo taken December 4th, 2026*
+*Photo taken December 4th, 2026 of Benin Court Art wall label addressing repatriation and relationship with Digital Benin Database*
 
 The Michael C. Rockefeller wing features a large donated collection of Arts of Africa, Oceania, and the Americas. These categories are associated in the traditional art history education but are also notably one of two categories in which the wing represents the culture rather than the cultures themselves within the API. The MET's API also notably lacks [provenance](https://www.objectsofaffectioncollection.com/studies/the-museum-with-the-best-provenance-in-the-world-and-the-sentence-it-cannot-file) as a category to query. However, provenance is available to search on the collections website. 
 
