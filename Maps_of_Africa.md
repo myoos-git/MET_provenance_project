@@ -1,6 +1,8 @@
 ## Maps of Africa
 
-These objects were collected in a different time in which Africa was colonized by Europe. 
+These objects were collected in a different time in which Africa was colonized by Europe. I felt it was significant to recognize the context in which these items were obtained. 
+
+
 ![Africa in 1947 Map](Map_of_Colonial_Africa_in_1947.svg)
 *Map of Africa during Henri Kamer's first trip of collecting art objects*
 
