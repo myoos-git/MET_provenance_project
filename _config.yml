@@ -21,3 +21,8 @@ theme: minima
 # theme: jekyll-theme-minima
 # theme: jekyll-theme-tactile
 # theme: jekyll-theme-slate
+header_pages:
+  - about.md
+  - Actors.md
+  - embedding-code.md
+  - sources.md
