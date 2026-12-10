@@ -20,6 +20,8 @@ This record is considered a highlighted item in the MET's African Art collection
 
 
 ![Date Inconsistencies](fuzzy_reasons.png) 
+
+
 *This table depicts the various inconsistences within my dataset*
 
 When begining my project I had noticed inconsistencies between provenance records. Large date ranges, uncertainty, or no date within an individual provenance record such as above. Additionally gaps between the creation date and the first record of provenance ranged wildy as shown below. 
