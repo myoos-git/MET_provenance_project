@@ -11,15 +11,22 @@
 ![Dogon Seated Couple Provenance Record Example](Seated_couple_provenance_record.png)
 *Note this record has no date for the first provenance record with makes the record 'incomplete'*
 
+
 This record is considered a highlighted item in the MET's African Art collection and is at the entrance of the gallery. However
+
 
 
 ### Date inconsistencies 
 
+
 ![Date Inconsistencies](fuzzy_reasons.png) 
+*This table depicts the various inconsistences within my dataset*
 
+When begining my project I had noticed inconsistencies between provenance records. Large date ranges, uncertainty, or no date within an individual provenance record such as above. Additionally gaps between the creation date and the first record of provenance ranged wildy as shown below. 
 
-When begining my project I had noticed inconsistencies between provenance records. Large date ranges, uncertainty, or no date within an individual provenance record such as above. Additionally gaps between the creation date and the first record of provenance ranged wildy as shown below. I had originally planned to compare these records with Western art counterparts however, the context of these objects is different. This collection of African art was donated rather than aquired so it is through Nelson Rockefeller's lens rather than the Metropolitian Museum of Art. There is also an inherit bias and misrepresentation of African art as it has often not been created to be art and does not follow the path of traditional provenance. Which would be an artist creating a work with the intention of selling it and being displayed as such. 
+I had originally planned to compare these records with Western art counterparts however, the context of these objects is different. This collection of African art was donated rather than aquired so it is through Nelson Rockefeller's lens rather than the Metropolitian Museum of Art. 
+
+There is also an inherit bias and misrepresentation of African art as it has often not been created to be art and does not follow the path of traditional provenance. Which would be an artist creating a work with the intention of selling it and being displayed as such. 
 
 ### Provenance Gaps
 
