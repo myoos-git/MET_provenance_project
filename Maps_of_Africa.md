@@ -1,0 +1,12 @@
+## Maps of Africa
+
+These objects were collected in a different time in which Africa was colonized by Europe. 
+![Africa in 1947 Map](Map_of_Colonial_Africa_in_1947.svg)
+*Map of Africa during Henri Kamer's first trip of collecting art objects*
+
+![Africa in 1957](Africa_1957.png) 
+*Map of Africa in 1957* 
+
+![African Independance Dates Map](Africa_independance_dates.svg)
+*Independance Dates of African Countries*
+
