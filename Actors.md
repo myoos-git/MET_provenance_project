@@ -2,7 +2,7 @@
 
 ![Table of Most Occurances in Provenance Names](Provenance_Names.png)
 
-After utilizing a function called explode which allowed me to look through each individual record of provenance and run a count of the most often occurances of the names the chart above was created. The unsurprising first two results are due to the donation of [the Primitive Art Museum's collection](https://resource.rockarch.org/story/nelson-rockefeller-museum-of-primitive-art-redefining-indigenous-art/) to the MET in May of 1969. Nelson A. Rockefeller also bequest personal art objects to the museum as well upon his death.
+I utilized a function called explode which allowed me to look through each individual record of provenance. Then ran a count function of the most often occurances of the names the chart above. The unsurprising first two results are due to the donation of [the Primitive Art Museum's collection](https://resource.rockarch.org/story/nelson-rockefeller-museum-of-primitive-art-redefining-indigenous-art/) to the MET in May of 1969. Nelson A. Rockefeller also bequest and donated personal art objects to the museum as well.
 
 
 ![John J. Klejman Wiki data occupation](Smuggler_Wiki.png)
