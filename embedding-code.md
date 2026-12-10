@@ -13,4 +13,4 @@ My notebook for this project is extensive in regular expressions that caveate th
 
 In order to clean to data into proper format for query, the data was formatted into a dictionary then provenance was extracted and utilizig the split function divided by semicolons to create individual provenance records. Then the records went through a variety of if statements that presented in true and false if formatted with complete or incomplete data. Incomplete meant it lacked the format of organization/person of ownership, place, and date. Dates were formatted highly irregularly and also required regular expressions to present the available information in a readable format. The inconsistency presented an interesting investigation in itself of 'fuzzy reasons' for uncertainty with dates. 
 
-Previous: [← About the Project](about.md)
+Next: [Maps of Africa→](Maps_of_Africa.md)
