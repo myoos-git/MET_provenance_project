@@ -34,6 +34,7 @@ There is also an inherit bias and misrepresentation of African art as it has oft
 
 ![Provenance Gaps Min and Max](Provenance_gaps.png)
 
+
 The above table depicts the filters on the provenance records to highlight the object date and the first date of provenance. The object dates were pften in a large range spanning a century or two which required the feature to record the maximum and minimum possible gap in provenance. It was also essential to note how many provenance records were undated prior to the first date of provenance. And finally including the name of the owner of the object at the first date associated with provenance. 
 
 
