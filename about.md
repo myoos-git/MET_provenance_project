@@ -42,7 +42,7 @@ The following object id's have complete provenance [312427](https://www.metmuseu
 ### Date inconsistencies 
 
 ![Date Inconsistencies](fuzzy_reasons.png) 
-*List of Date inconsistencies within provenance records*
+
 
 Date inconsistencies became the biggest challenge when data cleaning as they are highly variable in format. The chart was created via the if and elif statements to understand the complexities of data dates. 
 
