@@ -12,3 +12,4 @@ These objects were collected in a different time in which Africa was colonized b
 ![African Independance Dates Map](Africa_independance_dates.svg)
 *Independance Dates of African Countries*
 
+Continued development of this project will include creating an interactive GIS map of African colonization overtime and to overlay MET African Art objects within the map to showcase their date of creation, earliest date of provenance, and credit line date. 
