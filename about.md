@@ -12,7 +12,7 @@
 *Note this record has no date for the first provenance record with makes the record 'incomplete'*
 
 
-This record is considered a highlighted item in the MET's African Art collection and is at the entrance of the gallery. However
+This record is considered a highlighted item in the MET's African Art collection and is at the entrance of the gallery. However, the date of creation has a range of 100-150 years and the first instance of a date associated with the provenance of 1977. This is the case for many objects within this collection. But this was only the beginning of many issues within the provenance records.
 
 
 
