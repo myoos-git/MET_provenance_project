@@ -1,5 +1,9 @@
 # MET provenance gaps and actors of African Art Objects
 
+
+by Megan Yoos
+
+
 ![African Art Installation in Michael C. Rockefeller Wing](MCR.jpg)
 *Photo by Bridgit Beyer © The Metropolitan Museum of Art*
 
