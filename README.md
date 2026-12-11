@@ -33,8 +33,6 @@ The MET API groups objects by Department and notably the African Art falls under
 
 ## Context and Methodology
 
-This home page links to two other Markdown files in the repo. Click them to see linking in action:
-
 - [Objects Investigated](about.md)
 - [Actors of Provenance](Actors.md)
 - [Notebook](embedding-code.md)
