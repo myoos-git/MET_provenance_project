@@ -10,7 +10,7 @@ by Megan Yoos
 In 2021, the New York Times reported on the Metropolitian Museum of Art's repatriation of two [Benin Bronzes](https://www.nytimes.com/2021/06/09/arts/design/met-museum-benin-bronzes-nigeria.html) and the institutions hesitance to return similar objects. The MET has 74 instances of '[taken](https://www.metmuseum.org/art/collection/search?searchField=provenance&department=The+Michael+C.+Rockefeller+Wing&geolocation=Africa&q=taken)' in provenance records of African Art in the Michael C. Rockefeller wing. The first 5 results are all currently on display. Many of these taken objects are associated with [British occupation of Benin](https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes) during the scramble for Africa in the late 19th century. Below I investigate the need for provenance research to be prioritized and expanded further to support the needs to address inconsistencies and relational growth with the communities in which the objects originate. 
 
 ![Benin Removed Label](Benin_Removed.JPG)
-*Note label states removed not taken within the exhibit*
+*Photo taken December 4th, 2026. Note label states removed not taken within the exhibit*
 
 
 ![Benin Court Art](Benin_Court_Art.jpg) 
