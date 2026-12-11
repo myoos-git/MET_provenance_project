@@ -37,7 +37,9 @@ This home page links to two other Markdown files in the repo. Click them to see 
 
 - [Objects Investigated](about.md)
 - [Actors of Provenance](Actors.md)
-- [Backend Methodology](embedding-code.md)
+- [Notebook](embedding-code.md)
+- [Maps of Africa](Maps_of_Africa.md)
+- [Bibliography](sources.md)
 
 Next: [Objects Investigated→](about.md)
 
